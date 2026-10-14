@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Maintenance - GEL SUD BÉNIN</title>
+
+    <meta name="description" content="La plateforme GEL SUD BÉNIN est actuellement en cours de maintenance. Nous serons bientôt de retour.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 25px;
+            background: linear-gradient(135deg, #f5f9ff, #ffffff);
+            color: #222;
+        }
+
+        .maintenance-container {
+            width: 100%;
+            max-width: 650px;
+            padding: 40px 25px;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        .logo {
+            display: block;
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            margin: 0 auto 25px;
+        }
+
+        h1 {
+            color: #b5121b;
+            font-size: clamp(25px, 5vw, 36px);
+            font-weight: 800;
+            margin-bottom: 25px;
+            letter-spacing: 2px;
+        }
+
+        .separator {
+            width: 80px;
+            height: 4px;
+            background: #b5121b;
+            margin: 0 auto 25px;
+            border-radius: 5px;
+        }
+
+        .maintenance-icon {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #123f73;
+            font-size: clamp(20px, 4vw, 27px);
+            margin-bottom: 15px;
+        }
+
+        .message {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        .status {
+            display: inline-block;
+            background: #fff3e0;
+            color: #8a4b08;
+            padding: 10px 18px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 35px;
+            font-size: 13px;
+            color: #888;
+        }
+
+        @media (max-width: 480px) {
+            .maintenance-container {
+                padding: 30px 18px;
+            }
+
+            .logo {
+                max-width: 240px;
+            }
+
+            .message {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="maintenance-container">
+
+        <!-- Logo GEL SUD BÉNIN -->
+        <img
+            src="gel-sud-benin-logo.jpeg"
+            alt="Logo GEL SUD BÉNIN"
+            class="logo"
+        >
+
+        <!-- Titre sous le logo -->
+        <h1>GEL SUD BÉNIN</h1>
+
+        <div class="separator"></div>
+
+        <div class="maintenance-icon" aria-hidden="true">
+            🛠️
+        </div>
+
+        <h2>Maintenance en cours</h2>
+
+        <p class="message">
+            Votre plateforme <strong>GEL SUD BÉNIN</strong>
+            est actuellement en cours de maintenance.
+            <br>
+            Nous travaillons pour améliorer nos services
+            afin de vous offrir une meilleure expérience.
+            <br><br>
+            Merci pour votre patience et votre compréhension.
+            <br>
+            Nous serons de retour très bientôt !
+        </p>
+
+        <div class="status">
+            ● Plateforme temporairement indisponible
+        </div>
+
+        <footer>
+            &copy; <span id="year"></span> GEL SUD BÉNIN.
+            Tous droits réservés.
+        </footer>
+
+    </main>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
